@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why Tau Leptons? — Jehanzeb Waqar</title>
+<meta name="description" content="At the ATLAS experiment, we are searching for heavier Higgs bosons — particles with masses above . If you have never worked on a collider search, the choic">
+<meta name="date" content="2026-12-24">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Why Tau Leptons?">
+<meta property="og:description" content="At the ATLAS experiment, we are searching for heavier Higgs bosons — particles with masses above . If you have never worked on a collider search, the choic">
+<meta property="og:url" content="https://jehanzebwaqar.com/notes/why-tau-leptons/">
+<link rel="canonical" href="https://jehanzebwaqar.com/notes/why-tau-leptons/">
+<meta name="theme-color" content="#0F1420">
+<link rel="icon" type="image/png" sizes="64x64" href="/assets/icon-64.png">
+<link rel="apple-touch-icon" href="/assets/icon-180.png">
+<link rel="stylesheet" href="/assets/style.css?v=ef4a351c">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+  onload="renderMathInElement(document.querySelector('.note-layout'), {delimiters: [{left: '$$', right: '$$', display: true}, {left: '$', right: '$', display: false}], throwOnError: false})"></script>
+<script>
+  (function () {
+    var t = 'light';
+    try { t = localStorage.getItem('theme') || 'light'; } catch (e) {}
+    document.documentElement.setAttribute('data-theme', t);
+  })();
+</script>
+</head>
+<body class="note-page">
+
+<header class="site-header static">
+  <a class="wordmark" href="/">Jehanzeb Waqar</a>
+  <div class="header-right">
+    <nav class="site-nav" aria-label="Main">
+      <a href="/#notebook">notebook</a>
+      <a href="/#teaching">teaching</a>
+      <a href="/#about">about</a>
+    </nav>
+    <button class="theme-toggle" type="button" aria-label="Switch to dark mode" data-theme-toggle>
+      <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"></path></svg>
+      <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg>
+    </button>
+  </div>
+</header>
+
+<main class="sec-light note-main">
+  <div class="note-layout">
+    <aside class="note-side">
+      <a class="back" href="/#notebook">← notebook</a>
+      <nav class="toc" aria-label="In this note">
+        <div class="label">In this note</div>
+        <ol><li><a href="#higgs-coupling-to-fermions">1. Higgs Coupling to Fermions</a></li><li><a href="#why-not-top-quarks">2. Why not top quarks?</a></li><li><a href="#why-not-bottom-quarks">3. Why not bottom quarks?</a></li><li><a href="#detecting-the-tau-leptons">4. Detecting the Tau Leptons</a></li></ol>
+      </nav>
+    </aside>
+    <article class="note">
+      <div class="tag">ENTRY #01 · THESIS · <time datetime="2026-12-24">2026-12-24</time></div>
+      <h1>Why Tau Leptons?</h1>
+<p>At the ATLAS experiment, we are searching for heavier Higgs bosons — particles with masses above <span class="nowrap">$400\,\text{GeV}$.</span> If you have never worked on a collider search, the choice of where to look can seem odd: we look for pairs of tau leptons.</p>
+<p>Why taus? Almost nobody talks about the tau lepton in introductory physics, and as we will see in a moment, it is not even the particle a heavy Higgs decays to most often. In this note, I'll try to explain some basic concepts as a first step. Later, I will connect it to my master's thesis focusing on the tau fake factor.</p>
+<hr>
+<h2 id="higgs-coupling-to-fermions">1. Higgs Coupling to Fermions</h2>
+<figure><div class="fig-row"><img src="fig1.png" alt="" loading="lazy"></div><figcaption>Tree-level Feynman diagram of a Higgs boson $H$ decaying into a fermion–antifermion pair <span class="nowrap">$f\bar{f}$,</span> with the vertex labeled by the Yukawa coupling <span class="nowrap">$g_{Hff} = y_f / \sqrt{2} = m_f / v$.</span></figcaption></figure>
+<p>In this diagram, a Higgs boson turns into a pair of matter particles (fermions), and the strength of that vertex is set by a number called the Yukawa coupling, <span class="nowrap">$y_f$.</span> The "strength" simply means how strongly the Higgs couples to a fermion–antifermion pair.</p>
+<p>The coupling strength depends on the mass of the fermions. A detailed explanation of why it depends on their mass will be covered in electroweak symmetry breaking. For now, just remember that the interaction strength $y_f$ is proportional to the fermion mass, i.e., $y_f \propto m_f$ (where $v \approx 246\,\text{GeV}$ is the Higgs vacuum expectation value):</p>
+<div class="math-display">$$
+m_f = \frac{y_f v}{\sqrt{2}} \quad \Longrightarrow \quad g_{Hff} = \frac{y_f}{\sqrt{2}} = \frac{m_f}{v}
+$$</div>
+<p>You have to read the above equation backwards. A heavier particle couples more strongly to the Higgs — and because it couples strongly, it is heavier. It sounds circular, but it's not.</p>
+<p>By Fermi's golden rule, the decay rate $\Gamma$ (probability per unit time that the Higgs decays into this channel) is proportional to the square of the decay amplitude <span class="nowrap">$\mathcal{M}$:</span></p>
+<div class="math-display">$$
+\Gamma(H \to f\bar{f}) \propto N_c\, |\mathcal{M}|^2 \propto N_c\, y_f^2 \propto N_c\, m_f^2
+$$</div>
+<p>(Here $N_c$ is the number of color charges: $N_c = 3$ for quarks, which come in three colors, and $N_c = 1$ for leptons.)</p>
+<p>The electron (<span class="nowrap">$m = 0.0005\,\text{GeV}$),</span> the muon (<span class="nowrap">$m = 0.106\,\text{GeV}$),</span> and the tau (<span class="nowrap">$m = 1.78\,\text{GeV}$)</span> behave identically in every force except for their mass. Using the above equation, we can calculate how often a Higgs decays into taus versus muons:</p>
+<div class="math-display">$$
+\frac{\Gamma(H \to \tau^+\tau^-)}{\Gamma(H \to \mu^+\mu^-)} = \frac{m_\tau^2}{m_\mu^2} \approx 280
+$$</div>
+<p>A Higgs boson decays to tau leptons roughly $(1.78 / 0.106)^2 \approx 280$ times more often than to muons, and more than ten million times more often than to electrons.</p>
+<p>So far, the lesson and understanding we need to carry forward is that the Higgs couples to fermions according to their mass. If we want to catch a Higgs boson decaying into matter, we only have three serious candidates in the Standard Model of particle physics:</p>
+<ul><li>the <strong>top quark</strong> (<span class="nowrap">$m \sim 173\,\text{GeV}$),</span></li><li>the <strong>bottom quark</strong> (<span class="nowrap">$m \sim 4.18\,\text{GeV}$),</span> and</li><li>the <strong>tau lepton</strong> (<span class="nowrap">$m \sim 1.78\,\text{GeV}$).</span></li></ul>
+<hr>
+<h2 id="why-not-top-quarks">2. Why not top quarks?</h2>
+<p>If heavier always wins, the obvious question is: why not look for <span class="nowrap">$H \to t\bar{t}$?</span> The top quark is almost a hundred times heavier than the tau.</p>
+<p>Here we need one piece of physics from beyond the Standard Model — just enough to see the mechanism. I will leave the details for a note on supersymmetry and the two-Higgs-doublet model. In these theories, a single Higgs field is no longer enough. You need two Higgs fields, which predict heavier neutral Higgs bosons ($H$ and <span class="nowrap">$A$)</span> alongside the $125\,\text{GeV}$ Higgs we already know.</p>
+<p>With two Higgs fields, one gives mass to up-type quarks (like the top), and the other gives mass to down-type fermions (like the bottom quark and the tau lepton). The ratio of their vacuum expectation values is a free parameter in supersymmetry, <span class="nowrap">$\tan\beta = v_2 / v_1$.</span></p>
+<p>When $\tan\beta$ is large, the heavy Higgs bosons couple <em>strongly</em> to down-type fermions (<span class="nowrap">$\propto \tan\beta$)</span> and <em>weakly</em> to top quarks (<span class="nowrap">$\propto \cot\beta$).</span> Even though the top quark is heavier, its decay rate is suppressed while bottom and tau decays get boosted.</p>
+<hr>
+<h2 id="why-not-bottom-quarks">3. Why not bottom quarks?</h2>
+<p>Now two candidates are left: bottom quarks (<span class="nowrap">$b\bar{b}$)</span> and tau leptons (<span class="nowrap">$\tau^+\tau^-$).</span> Both are down-type, so both get the same $\tan\beta$ boost.</p>
+<p>On paper, bottom quarks still look like the clear winner. A bottom quark is more than twice as heavy as a tau, and it has three color charges instead of one. Plugging those into our scaling rule gives:</p>
+<div class="math-display">$$
+\frac{\Gamma(H \to b\bar{b})}{\Gamma(H \to \tau^+\tau^-)} \approx 3\left(\frac{m_b}{m_\tau}\right)^2 \sim 10\text{–}15
+$$</div>
+<p>At high <span class="nowrap">$\tan\beta$,</span> roughly $90\%$ of heavy Higgs decays go into <span class="nowrap">$b\bar{b}$,</span> and only about $10\%$ go into <span class="nowrap">$\tau^+\tau^-$.</span></p>
+<p>So why chase the $10\%$ $\tau$ channel? Because ATLAS collides protons. These collisions produce quark and gluon sprays ("jets"), including an enormous number of $b\bar{b}$ pairs. Searching for a rare $H \to b\bar{b}$ signal against that QCD multijet background is like searching for a needle in a haystack.</p>
+<p>In collider physics, we are always interested in the signal-to-background ratio instead of raw signal. Going after <span class="nowrap">$\tau^+\tau^-$,</span> we give up a factor of ten in signal rate, but that buys us orders of magnitude less background.</p>
+<figure><div class="fig-row"><img src="fig2.png" alt="" loading="lazy"></div></figure>
+<hr>
+<h2 id="detecting-the-tau-leptons">4. Detecting the Tau Leptons</h2>
+<p>Choosing the tau solves the $b\bar{b}$ background problem, but it comes with its own experimental challenges.</p>
+<p>Electrons and muons live long enough to fly straight through the ATLAS detector and leave clean tracks. The tau does not. Because $m_\tau \approx 1.78\,\text{GeV}$ is heavier than light mesons like the pion (<span class="nowrap">$0.14\,\text{GeV}$),</span> the tau is the <em>only</em> lepton heavy enough to decay into hadrons. It travels less than a tenth of a millimeter (<span class="nowrap">$c\tau \approx 87\,\mu\text{m}$)</span> before decaying — right inside the beam pipe, before it touches a sensor.</p>
+<p>So we never see a tau directly; we only reconstruct its debris:</p>
+<ul><li><strong>About $35\%$ of the time</strong>, it decays leptonically into an electron or muon plus two neutrinos.</li><li><strong>About $65\%$ of the time</strong>, it undergoes a hadronic tau decay, producing a tight, narrow spray of one or three charged pions (often with neutral pions) and a neutrino.</li></ul>
+<p>If we ignored hadronic decays and only kept electrons and muons, we would throw away $1 - 0.35^2 \approx 88\%$ of all $\tau^+\tau^-$ pairs. To stay sensitive to a heavy Higgs, we have to use hadronic taus.</p>
+<figure><div class="fig-row"><img src="fig3.png" alt="" style="max-width:294px" loading="lazy"><img src="fig4.png" alt="" style="max-width:308px" loading="lazy"></div><figcaption>Left: a 3-prong hadronic tau decay, with three charged pions (<span class="nowrap">$\pi^+, \pi^+, \pi^-$)</span> and a neutral pion (<span class="nowrap">$\pi^0$,</span> dashed) tightly collimated inside the narrow inner core cone (blue), leaving the surrounding isolation cone (green) empty. Right: a typical QCD jet of hadrons, with many charged and neutral particles spread broadly across and beyond the cone. Figures adapted from Y. Sakurai, "The ATLAS Tau Trigger Performance during LHC Run 1 and Prospects for Run 2" (2014), <a href="https://inspirehep.net/literature/1315688">INSPIRE-HEP 1315688</a> (<a href="https://arxiv.org/abs/1409.2699">arXiv:1409.2699</a>).</figcaption></figure>
+<p>And that leads to the central challenge of the search. Most QCD jets are wide and messy, so they are easy to reject. Every once in a while, though, an ordinary quark or gluon jet happens to fragment into a narrow spray of one or three charged particles that looks identical to a hadronic tau decay. The chance of any single jet doing this is tiny, but the LHC produces billions of jets — so these "fake taus" become one of our largest backgrounds.</p>
+<p>Computer simulations (Monte Carlo simulations) cannot model these rare jet fluctuations reliably. Instead of trusting a simulation, we measure the jet-to-tau misidentification rate directly from real ATLAS data using the tau fake factor method.</p>
+      <a class="back end" href="/#notebook">← back to the notebook</a>
+    </article>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© 2026 Jehanzeb Waqar</span>
+    <div class="footer-right">
+      <a href="/privacy/">privacy</a>
+      <button class="theme-toggle" type="button" aria-label="Switch to dark mode" data-theme-toggle>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"></path></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg>
+      </button>
+    </div>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    var root = document.documentElement;
+    var buttons = document.querySelectorAll('[data-theme-toggle]');
+    function label() {
+      var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      buttons.forEach(function (b) { b.setAttribute('aria-label', 'Switch to ' + next + ' mode'); });
+    }
+    buttons.forEach(function (b) {
+      b.addEventListener('click', function () {
+        var t = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+        root.setAttribute('data-theme', t);
+        try { localStorage.setItem('theme', t); } catch (e) {}
+        label();
+      });
+    });
+    label();
+  })();
+</script>
+
+</body>
+</html>
