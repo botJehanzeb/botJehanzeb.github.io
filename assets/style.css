@@ -263,3 +263,6 @@ section h2 { margin: 8px 0 32px; font-size: clamp(32px, 4vw, 44px); font-weight:
 .entry:has(.entry-link):hover { border-color: var(--link-ink); }
 [data-theme="dark"] .entry:has(.entry-link):hover { border-color: var(--pencil); }
 .nowrap { white-space: nowrap; }
+.note .reply { margin-top: 48px; padding-top: 24px; border-top: 1px solid #DCD4C4; font-size: 17px; color: var(--ink-dim); }
+.note .reply + .back.end { margin-top: 16px; }
+[data-theme="dark"] .note .reply { border-top-color: var(--line); color: var(--text-dim); }
