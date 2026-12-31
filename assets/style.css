@@ -266,3 +266,10 @@ section h2 { margin: 8px 0 32px; font-size: clamp(32px, 4vw, 44px); font-weight:
 .note .reply { margin-top: 48px; padding-top: 24px; border-top: 1px solid #DCD4C4; font-size: 17px; color: var(--ink-dim); }
 .note .reply + .back.end { margin-top: 16px; }
 [data-theme="dark"] .note .reply { border-top-color: var(--line); color: var(--text-dim); }
+.note [id] { scroll-margin-top: 24px; }
+.note .fn-ref { font-size: 0.72em; line-height: 0; margin-left: 1px; }
+.note .fn-ref a, .note .fn-back { text-decoration: none; }
+.note .footnotes { margin-top: 48px; padding-top: 20px; border-top: 1px solid #DCD4C4; font-size: 16px; line-height: 1.6; color: var(--ink-mute); }
+.note .footnotes ol { margin: 0; padding-left: 24px; }
+.note .footnotes li { margin-bottom: 6px; }
+[data-theme="dark"] .note .footnotes { border-top-color: var(--line); color: var(--text-dim); }
